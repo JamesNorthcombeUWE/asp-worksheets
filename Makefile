@@ -1,4 +1,4 @@
-all: src/task1 src/task1_2
+all: src/task1 src/task1_2 src/task2_sum
 
 # shared pieces every program needs
 src/asm_io.o: src/asm_io.asm src/asm_io.inc
@@ -21,7 +21,14 @@ src/task1_2.o: src/task1_2.asm src/asm_io.inc
 src/task1_2: src/driver.o src/task1_2.o src/asm_io.o
 	gcc -m32 src/driver.o src/task1_2.o src/asm_io.o -o src/task1_2
 
+# task 2: sum array 1..100
+src/task2_sum.o: src/task2_sum.asm src/asm_io.inc
+	nasm -f elf -I src/ src/task2_sum.asm -o src/task2_sum.o
+
+src/task2_sum: src/driver.o src/task2_sum.o src/asm_io.o
+	gcc -m32 src/driver.o src/task2_sum.o src/asm_io.o -o src/task2_sum
+
 clean:
-	rm -f src/*.o src/task1 src/task1_2
+	rm -f src/*.o src/task1 src/task1_2 src/task2_sum
 
 .PHONY: all clean
