@@ -1,4 +1,4 @@
-all: src/task1 src/task1_2 src/task2_sum
+all: src/task1 src/task1_2 src/task2_sum src/task2_range
 
 # shared pieces every program needs
 src/asm_io.o: src/asm_io.asm src/asm_io.inc
@@ -28,7 +28,14 @@ src/task2_sum.o: src/task2_sum.asm src/asm_io.inc
 src/task2_sum: src/driver.o src/task2_sum.o src/asm_io.o
 	gcc -m32 src/driver.o src/task2_sum.o src/asm_io.o -o src/task2_sum
 
+# task 2: sum a user-chosen range
+src/task2_range.o: src/task2_range.asm src/asm_io.inc
+	nasm -f elf -I src/ src/task2_range.asm -o src/task2_range.o
+
+src/task2_range: src/driver.o src/task2_range.o src/asm_io.o
+	gcc -m32 src/driver.o src/task2_range.o src/asm_io.o -o src/task2_range
+
 clean:
-	rm -f src/*.o src/task1 src/task1_2 src/task2_sum
+	rm -f src/*.o src/task1 src/task1_2 src/task2_sum src/task2_range
 
 .PHONY: all clean
