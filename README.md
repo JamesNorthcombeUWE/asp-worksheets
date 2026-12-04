@@ -215,11 +215,13 @@ end_read:
 | Name | Number | Expected | Result |
 |---|---|---|---|
 | James | 51 | 51 welcome lines (lowest valid) | ✔ |
+| James | 99 | 99 welcome lines (highest valid) | ✔ |
 | James | 50 | error: too small (just outside) | ✔ |
 | James | 100 | error: too big (just outside) | ✔ |
 | James Northcombe | 75 | name with a space works | ✔ |
 
 ![Welcome – valid](images/task2_welcome_valid.png)
+![Welcome – 99 counted](images/task2_welcome_99.png)
 ![Welcome – number too small](images/task2_welcome_error_small.png)
 ![Welcome – number too big](images/task2_welcome_error_big.png)
 
@@ -323,7 +325,7 @@ Other parts:
 | Null terminator | The 0 byte at the end of a string that marks where it stops |
 
 ## Use of AI
-I used Claude (Anthropic) as a tutor for this worksheet. It helped me set up access to csctcloud and GitHub, explained assembler concepts, gave me code for Tasks 2 and 3, and drafted this README. I built and tested every program myself and went through the code to make sure I understand how it works. [Edit this so it accurately describes how you used it.]
+I used Claude to help me with this worksheet. It explained assembler concepts, helped me with code for Tasks 2 and 3, and helped me to write this README, including formatting. I built and tested every program myself and went through the code to make sure I understood how it works.
 
 ## References
 Carter, P.A. (2006) *PC Assembly Language*. Available at: http://pacman128.github.io/pcasm/ (Accessed: 3 December 2026).
