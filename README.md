@@ -325,11 +325,15 @@ Other parts:
 | Null terminator | The 0 byte at the end of a string that marks where it stops |
 
 ## Use of AI
-I used Claude to help me with this worksheet. It explained assembler concepts, helped me with code for Tasks 2 and 3, and helped me to write this README, including formatting. I built and tested every program myself and went through the code to make sure I understood how it works.
+I used Claude to help me with this worksheet. It explained the assembler concepts, wrote some of the code for Task 2 and the Makefile for Task 3, and drafted this README, which I edited. I built and tested every program myself, and went through the code to make sure I understand how it works.
 
 ## References
+Anthropic (2026) *Claude* [Large language model]. Available at: https://claude.ai (Accessed: 3 December 2026).
+
 Carter, P.A. (2006) *PC Assembly Language*. Available at: http://pacman128.github.io/pcasm/ (Accessed: 3 December 2026).
 
 Gaster, B.R. (2026) *Assembler Introduction* [Lecture slides]. UFCFWK-15-2 Advanced Systems Programming. University of the West of England.
+
+Gaster, B.R. (2026) *Worksheet 1: An Echo of Assembler*. UFCFWK-15-2 Advanced Systems Programming. University of the West of England.
 
 GNU (no date) *GNU Make Manual*. Available at: https://www.gnu.org/software/make/manual/ (Accessed: 3 December 2026).
